@@ -1,0 +1,13 @@
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.AssemblyInfoInputs.cache
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.AssemblyInfo.cs
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.csproj.CoreCompileInputs.cache
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.sourcelink.json
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/bin/Debug/net10.0/Ledger.Core.deps.json
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/bin/Debug/net10.0/Ledger.Core.dll
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/bin/Debug/net10.0/Ledger.Core.pdb
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.dll
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/refint/Ledger.Core.dll
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.Core.pdb
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/ref/Ledger.Core.dll
+/Users/yanesh/code/dotnet-refresher/Ledger.Core/obj/Debug/net10.0/Ledger.C.F273EC5C.Up2Date

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Ledger.Cli/Ledger.Cli.csproj" />
+  <Project Path="Ledger.Core/Ledger.Core.csproj" />
+</Solution>
